@@ -3,9 +3,9 @@ This page works as a collection of used frameworks, libraries or plugins for the
 # Framework:
 
 # Libraries:
-In use:
+### In use:
 * [Angular Material](https://material.angular.io/) -- A powerful fronted UI development framework.
-For future use possible:
+### For future use possible:
 * [Angular Flex](https://github.com/angular/flex-layout/wiki/Using-Angular-CLI) -- A flexible grid system like bootstrap for angular material and angular. Bootstrap would be too much mixed with angular material.
 
 
