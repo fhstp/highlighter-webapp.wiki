@@ -4,5 +4,7 @@ This page works as a collection of used frameworks, libraries or plugins for the
 Angular 6
 
 # Libraries:
-Fontawesome 4.7 und Bootstrap 4
+- Fontawesome 4.7 
+- Bootstrap 4
+
 # PlugIns:
